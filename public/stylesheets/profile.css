@@ -1,0 +1,119 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Animated Gradient Background for the Body */
+  body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(270deg, #ff6ec4, #7873f5, #4ADEDE, #FEC260);
+    background-size: 800% 800%;
+    animation: gradientAnimation 20s ease infinite;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  
+  @keyframes gradientAnimation {
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  /* Centering Container */
+  .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  /* Profile Card with Glassmorphism */
+  .profile-card {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    overflow: hidden;
+    width: 300px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    color: #fff;
+  }
+  
+  /* Profile Header */
+  .profile-header {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    text-align: center;
+  }
+  
+  /* Ensure the profile picture container from Tailwind is overridden */
+  .profile-header .w-32.h-32 {
+    width: 8rem; /* roughly 128px */
+    height: 8rem;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid rgba(255, 255, 255, 0.7);
+  }
+  
+  /* Profile Image */
+  .profile-header img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  /* Profile Info */
+  .profile-info {
+    padding: 15px;
+    text-align: center;
+  }
+  
+  .profile-info .name {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+  }
+  
+  .profile-info .email {
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: #f9e0a3;
+  }
+  
+  /* Neon Button Styling */
+  .neon-button {
+    display: block;
+    margin: 15px auto;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background: linear-gradient(145deg, #FFD700, #FF7E5F);
+    border: none;
+    border-radius: 25px;
+    box-shadow: 0 8px 15px rgba(255, 126, 95, 0.3),
+                inset 0 -3px 5px rgba(255, 215, 0, 0.5);
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .neon-button:hover {
+    background: linear-gradient(145deg, #FFA500, #FF4500);
+    box-shadow: 0 12px 20px rgba(255, 69, 0, 0.5),
+                inset 0 -5px 8px rgba(255, 165, 0, 0.6);
+    transform: translateY(-3px);
+  }
+  
+  .neon-button:active {
+    background: linear-gradient(145deg, #FF6347, #FFD700);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2),
+                inset 0 -3px 6px rgba(255, 99, 71, 0.6);
+    transform: translateY(2px);
+  }
+  

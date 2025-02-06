@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Expense Tracker</title>
+  <link rel="stylesheet" href="/stylesheets/cal.css">
+  <script src="/javascripts/cal.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h2>Trip Details</h2>
+    
+    <div id="input-container">
+      <div class="line">
+        <input type="text" id="trip-name" placeholder="Enter the trip name" />
+      </div>
+      <div class="line">
+        <input type="text" placeholder="Enter your name" />
+        <select>
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="INR">INR</option>
+          <option value="JPY">JPY</option>
+        </select>
+        <input type="number" placeholder="Money spent" />
+        <button onclick="addLine(this)">+</button>
+      </div>
+    </div>
+  
+    <input class="submit-btn" type="submit" value="Submit" onclick="submitData()" />
+  </div>
+  
+  
+  
+</html>

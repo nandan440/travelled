@@ -1,0 +1,140 @@
+/* Animated Gradient Background for the Page */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(270deg, #ff6ec4, #7873f5, #4ADEDE, #FEC260);
+  background-size: 800% 800%;
+  animation: gradientAnimation 20s ease infinite;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes gradientAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Glassmorphism Container */
+.container {
+  max-width: 600px;
+  width: 90%;
+  margin: 40px auto;
+  padding: 20px 30px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+/* Heading Styles */
+h2 {
+  font-size: 2.5rem;
+  margin: 20px 0;
+  color: #fff;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Input Container & Line Layout */
+#line-container,
+#input-container {
+  width: 100%;
+}
+
+.line {
+  margin-bottom: 15px;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Input and Select Fields */
+.line input[type="text"],
+.line input[type="number"],
+.line select {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 5px;
+  width: calc(50% - 15px);
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.line input[type="text"]::placeholder,
+.line input[type="number"]::placeholder {
+  color: #eee;
+}
+
+/* Focus Effects */
+.line input[type="text"]:focus,
+.line input[type="number"]:focus,
+.line select:focus {
+  outline: none;
+  border-color: #FEC260;
+  box-shadow: 0 0 8px rgba(254, 194, 96, 0.8);
+}
+
+/* Button for Adding More Lines */
+button {
+  background-color: #ff6ec4;
+  border: none;
+  color: #fff;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #e65aa8;
+  transform: translateY(-2px);
+}
+
+button:disabled {
+  background-color: rgba(255, 255, 255, 0.4);
+  color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Submit Button Styles */
+.submit-btn {
+  display: block;
+  margin: 20px auto 0 auto;
+  background-color: #FEC260;
+  color: #333;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #e0a847;
+  transform: translateY(-2px);
+}
+
+/* Responsive Styles */
+@media (max-width: 600px) {
+  .line {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .line input[type="text"],
+  .line input[type="number"],
+  .line select,
+  button {
+    width: 100%;
+  }
+}

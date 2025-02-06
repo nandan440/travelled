@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Page</title>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+    <link rel="stylesheet" href="/stylesheets/profile.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body>
+    <div class="container">
+        <div class="profile-card">
+            <div class="profile-header ">
+                <div class="relative inline-block">
+                    <div class="w-32 h-32 bg-zinc-200 rounded-full overflow-hidden">
+                        <img class="h-full w-full object-cover"
+                         src="/images/uploads/<%= user.profileImage %>" alt="img">
+                       </div>
+                       <span id="uploadicon" class="w-10 h-10 absolute bottom-2 right-2 rounded-full flex items-center justify-center bg-gradient-to-r from-blue-500 via-teal-400 to-green-400 shadow-md border-2 border-white hover:scale-110 transform transition duration-300">
+                        <i class="text-white ri-pencil-fill text-xl"></i>
+                    </span>
+                </div>
+                
+            </div>
+            <div class="profile-info">
+                <h1 class="name"><%= user.name %></h1>
+                <p class="email"><%= user.email %></p>
+            </div>
+            <div >
+                <button class="neon-button">Trips</button>
+              </div>
+        </div>
+        <form id="uploadform" hidden action="/fileupload" method="post" enctype="multipart/form-data">
+            <input type="file" name="image">
+          </form>
+
+    </div>
+  
+    <script>
+        document.querySelector("#uploadicon").addEventListener("click", () => {
+           document.querySelector("#uploadform input").click();
+        })
+      
+        document.querySelector("#uploadform input").addEventListener("change", () => {
+           document.querySelector("#uploadform").submit();
+        })
+      </script>
+</body>
+</html>
