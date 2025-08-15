@@ -28,6 +28,9 @@ router.get('/submit', function(req, res, next) {
 router.get('/about', function(req, res, next) {
   res.render('about');
 });
+router.get('/trips', function(req, res, next) {
+  res.render('trips');
+});
 
 router.get('/register', function(req, res, next) {
   res.render('register');
